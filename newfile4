@@ -1,0 +1,14 @@
+git add .
+git commit -m "Added Docker basics"
+git push origin master
+
+My DevOps Learning
+Day 1: Git Basics
+Day 2: Linux Commands
+Day 3: Docker Basics
+
+wo possibilities:
+
+Case A: No conflict
+
+If Git can combine the changes automatically, your README will contain:
