@@ -1,0 +1,9 @@
+newfile3
+
+git add README.md
+git commit -m "Resolved merge conflict"
+git push origin master
+
+git add .
+git commit -m "Added Docker basics"
+git push origin master
